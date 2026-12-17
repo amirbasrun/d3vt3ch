@@ -62,7 +62,7 @@ If you're looking for someone who can **build people AND systems**, let’s conn
 ## 📊 GitHub Performance
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=d3vt3ch&cache_seconds=86400" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=amirbasrun&cache_seconds=86400" />
 </p>
 
 ---
@@ -70,7 +70,7 @@ If you're looking for someone who can **build people AND systems**, let’s conn
 ## 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/d3vt3ch/d3vt3ch/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/amirbasrun/d3vt3ch/output/github-contribution-grid-snake.svg" />
 </p>
 
 ---
